@@ -47,7 +47,7 @@ VS Code，全称 `Visual Studio Code`，是一款优秀的代码编辑器。
 
 ###  1.2. <a name='why-not-other-editor'></a>为什么不使用其它的编辑器？
 
-TeXstudio 也是一款优秀的 LaTeX 编辑器，如果能配置好，使用起来也是十分高效，具体的配置在 [install-latex-guide-zh-cn.pdf](http://mirrors.ctan.org/info/install-latex-guide-zh-cn/install-latex-guide-zh-cn.pdf) 的第五章或知乎 [说一说 TeXstudio](https://zhuanlan.zhihu.com/p/435589701) 中有介绍，如果感兴趣的用户可以自行查看。
+TeXstudio 也是一款优秀的 LaTeX 编辑器，如果能配置好，使用起来也是十分高效，具体的配置在 [install-latex-guide-zh-cn.pdf](http://mirrors.ctan.org/info/install-latex-guide-zh-cn/install-latex-guide-zh-cn.pdf) 的第五章有介绍，如果感兴趣的用户可以自行查看。
 
 但是作为一个模版开发者，我必须要考虑到用户的学习成本和配置上手难易程度，相比于 TeXstudio 的一条条配置，我觉得 VS Code 通过 `setting.json` 的统一配置更适合初学者或是对代码接触很少的用户，更容易通过教程进行安装配置。
 
@@ -163,7 +163,7 @@ sudo choco install vscode
   - 作用：编译
   - 点击`>`右边，则会用配置好的第一个编译方式进行编译
   - 点击`>`，则会出现所有配置好的编译方式或编译链
-    ![Build LaTeX project](https://images.gitee.com/uploads/images/2022/0302/144322_e219d467_7693572.png "屏幕截图.png")
+  ![Build LaTeX project](https://images.gitee.com/uploads/images/2022/0302/144322_e219d467_7693572.png "屏幕截图.png")
     - `Clean up auxiliary files`：清除部分中途文件
     - `Terminate current compilation`：终止编译，在代码出错导致编译停不下来时使用
     - `Recipe:xelatex`：使用`xelatex`方式编译一次
@@ -175,14 +175,14 @@ sudo choco install vscode
   - 作用：查看编译出的PDF
   - 点击`>`右边，则会用配置好的默认查看方式进行，如根据上述VS Code配置，Windows用户是用VS Code内部阅读器打开，而Mac用户取决于是否配置Skim阅读器
   - 点击`>`，则会出现一些查看方式
-    ![View LaTeX PDF](https://images.gitee.com/uploads/images/2022/0302/144610_97dbdf52_7693572.png "屏幕截图.png")
+  ![View LaTeX PDF](https://images.gitee.com/uploads/images/2022/0302/144610_97dbdf52_7693572.png "屏幕截图.png")
     - `View in VS Code tab`：在VS Code内部的阅读器中打开PDF
     - `View in web browser`：在默认浏览器中打开PDF
     - `View in external viewer`：在配置的外接阅读器中打开PDF，如果没有配置则点击无效
 - `Navigate,select,and edit`
   - 作用：正向搜索以及一些环境的操作
   - 点击`>`或点击`>`右边都是出现子选项
-    ![Navigate,select,and edit](https://images.gitee.com/uploads/images/2022/0302/145847_a6a7cd26_7693572.png "屏幕截图.png")
+  ![Navigate,select,and edit](https://images.gitee.com/uploads/images/2022/0302/145847_a6a7cd26_7693572.png "屏幕截图.png")
     - `SyncTeX from cursor`：正向搜索。将鼠标的光标点击在想要定位的`.tex`代码处，然后点击`SyncTeX from cursor`则会定位到PDF相应的部分。
 
   <!-- 最后一个 `Insert %!TeX root magic comment` 用于快速在子 `.tex` 文件中注明主 `.tex` 文件，这样就可以在子文件中直接运行 recipe 中的命令，VS Code 会自动去找到主文件并进行编译，而不需要点到主文件再编译 -->
@@ -278,9 +278,9 @@ sudo choco install vscode
       ]
     },
     {
-      "name": "latexmk",
+      "name": "latexmk-xelatex",
       "tools": [
-        "latexmk"
+        "latexmk-xelatex"
       ]
     },
     {
@@ -517,11 +517,11 @@ sudo choco install vscode
 ####  4.3.1. <a name='open-a-folder-in-VSCode'></a>如何在 VS Code 中打开目录
 
 1. 在刚打开VS Code后点击`打开`
-    ![](https://images.gitee.com/uploads/images/2022/0302/170755_28f5b6c2_7693572.png "屏幕截图.png")
+  ![](https://images.gitee.com/uploads/images/2022/0302/170755_28f5b6c2_7693572.png "屏幕截图.png")
 
 2. 或者在左上角点击`文件`然后点击`打开文件夹`
-    ![](https://images.gitee.com/uploads/images/2022/0302/171338_9c9a3dfb_7693572.png "屏幕截图.png")
-    ![](https://images.gitee.com/uploads/images/2022/0302/171421_22811208_7693572.png "屏幕截图.png")
+  ![](https://images.gitee.com/uploads/images/2022/0302/171338_9c9a3dfb_7693572.png "屏幕截图.png")
+  ![](https://images.gitee.com/uploads/images/2022/0302/171421_22811208_7693572.png "屏幕截图.png")
 
 然后选择所需的目录（注意不是目录的某个子目录，否则左侧只有子目录会显示）点击打开即可
 ![](https://images.gitee.com/uploads/images/2022/0302/170930_6491dd62_7693572.png "屏幕截图.png")
