@@ -364,13 +364,13 @@ sudo choco install vscode
   "latex-workshop.message.warning.show": false,  
   "latex-workshop.synctex.afterBuild.enabled": true,
   // // 保存时就启动 Build 编译，Build 默认调用 recipe 中的第一条命令，这里默认注释掉，如果需要可以取消注释
-  // "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.autoBuild.run": "never",
   "editor.tabSize": 2,
   "editor.wordWrap": "bounded",
   // 取当前窗口大小和 wordWrapColumn 的最小值来决定 VS Code 中一行的换行位置
   "editor.wordWrapColumn": 120,
   // 编辑器字体大小设置
-  "editor.fontSize": 20,
+  "editor.fontSize": 16,
   // 当 VS Code 失去焦点时自动保存文件
   "files.autoSave": "onWindowChange",
   // 终端字体大小设置
